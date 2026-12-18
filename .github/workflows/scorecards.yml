@@ -14,8 +14,8 @@ on:
   push:
     branches: ["main"]
 
-# Declare default permissions as read only.
-permissions: read-all
+# global permissions; the job below declares exactly what it needs
+permissions: {}
 
 jobs:
   scorecards-analysis:
